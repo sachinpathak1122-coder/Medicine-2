@@ -1,0 +1,7 @@
+{
+  "name": "MedSmart Pro",
+  "description": "A professional personal medicine organizer with AI-powered symptom matching, stock tracking, and automated drug information fetching.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
